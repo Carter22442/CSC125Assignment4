@@ -1,0 +1,31 @@
+<div class="card mt-4">
+  <div class="card-header">
+    <h5 class="card-title text-success fw-bold">BMI Calculator</h5>
+  </div>
+
+  <div class="card-body">
+    <div class="row">
+      
+      <div class="col">
+        <h6>Weight (lbs):</h6>
+        <input class="form-control border-3 border-success mt-3" type="number" [(ngModel)]="weight"/>
+      </div>
+
+      <div class="col">
+        <h6>Height (ft):</h6>
+        <input class="form-control border-3 border-success mt-3" type="number" [(ngModel)]="feet"/>
+      </div>
+
+      <div class="col">
+        <h6>Height (in):</h6>
+        <input class="form-control border-3 border-success mt-3" type="number" [(ngModel)]="inches"/>
+      </div>
+
+    </div>
+
+    <button class="btn btn-success mt-3" (click)="calculate()">Calculate BMI</button>
+
+    <p class="mt-3">Your BMI: {{bmi}}</p>
+
+  </div>
+</div>

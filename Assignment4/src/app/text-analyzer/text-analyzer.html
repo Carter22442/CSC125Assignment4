@@ -1,0 +1,16 @@
+<div class="card mt-3">
+  <div class="card-header">
+    <h5 class="card-title text-success fw-bold">Text Analyzer</h5>
+  </div>
+
+  <div class="card-body">
+    <h5>Enter your sentence:</h5>
+
+    <input class="form-control border-3 border-success mt-3" type="text" [(ngModel)]="text"/>
+
+    <button class="btn btn-success mt-3" (click)="countText()">Detect Letters</button>
+
+    <p class="mt-3">Vowels: {{vowels}}</p>
+    <p>Consonants: {{consonants}}</p>
+  </div>
+</div>
